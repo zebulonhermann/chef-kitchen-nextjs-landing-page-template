@@ -24,25 +24,25 @@ Welcome to the **Chefs Kitchen Nextjs Landing Page Template**! This guide will w
 
 The easiest way to get started is by cloning the repository or download the zip file. You can do this with the following command:
 
-```bash
+\`\`\`bash
 git clone https://github.com/GetNextjsTemplates/chef-kitchen-nextjs-landing-page-template.git
-```
+\`\`\`
 
 #### 2. **Install Dependencies**
 
 Install the relative Dependencies of the template. You can do this with the following command:
 
-```bash
+\`\`\`bash
 npm install
-```
+\`\`\`
 
 #### 3. **Start the Development Server**
 
 Once the dependencies are installed, you can start a local development server to preview the template: 
 
-```bash
+\`\`\`bash
 npm run dev
-```
+\`\`\`
 
 ---
 
